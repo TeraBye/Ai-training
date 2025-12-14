@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../STUDY/SPRINGBOOT2025/ONLINE-EXAM/E-learning-1.0.0"
+		},
+		{
+			"path": "../WORK/odoo-work/odoo-16.0"
+		},
+		{
+			"path": "../STUDY/SPRINGBOOT2025/ERP-CLASSROOM"
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
